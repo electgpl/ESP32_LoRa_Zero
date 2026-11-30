@@ -197,7 +197,7 @@ The board is programmed directly over USB-C (native USB-Serial-JTAG).
 
 **Entering bootloader manually:** hold BOOT, press RESET, release BOOT.
 
-**Example sketch:** [`firmware/examples/LoRaBasic`](firmware/examples/LoRaBasic/LoRaBasic.ino), which uses [RadioLib](https://github.com/jgromes/RadioLib).
+**Example sketch:** [`firmware/examples/LoRaBasic`](firmware/LoRaBasic.ino), which uses [RadioLib](https://github.com/jgromes/RadioLib).
 - Prints board info over USB: chip, flash size, PSRAM detected.
 - Sends a LoRa packet every 10 s, and when BOOT is pressed.
 - Listens between transmissions and prints the received packets with RSSI, SNR and frequency error.
