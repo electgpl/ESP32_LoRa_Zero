@@ -3,7 +3,7 @@
 **ESP32-S3 + SX1262 development board in the Raspberry Pi Zero form factor (65 × 30 mm).**
 Wi-Fi / BLE / ESP-NOW and sub-GHz LoRa on one board, powered from USB-C. External antennas on U.FL for both radios.
 
-Designed by **ELECTGPL** in KiCad, fully discrete (no radio modules), and released as open hardware.
+Designed by **ELECTGPL**, fully discrete (no radio modules), and released as open hardware.
 
 <p align="center">
   <img src="docs/img/hero.jpg" width="80%" alt="ESP32 LoRa Zero">
@@ -49,22 +49,14 @@ Header 5V (pins 2/4) ───────────┘                       
 
 ```
 hardware/
-  ESP32_LoRa_Zero.kicad_pro      KiCad project
-  ESP32_LoRa_Zero.kicad_sch      Root sheet (hierarchical)
-  EPS.kicad_sch                  Power: USB-C input, power mux, buck-boost
-  CONN.kicad_sch                 USB-C connector and 2x20 header
-  WLAN.kicad_sch                 ESP32-S3, flash, crystal, Wi-Fi RF
-  LORA.kicad_sch                 SX1262, TCXO, RF front-end
-  ESP32_LoRa_Zero.kicad_pcb      PCB layout
-  bom/                           BOM (NextPCB format)
+  Altium Files                   Full Files for Altium Designer
+  KiCad Files                    Full Files for KiCad
 firmware/
   examples/LoRaBasic/            Basic LoRa TX/RX example (Arduino + RadioLib)
 docs/
   ESP32_LoRa_Zero.pdf            Schematic PDF
   img/                           Photos, layer plots and measurement captures
 ```
-
-> The design files require **KiCad 10** or newer.
 
 ## Schematic overview
 
