@@ -9,15 +9,7 @@ Designed by **ELECTGPL** in KiCad, fully discrete (no radio modules), and releas
   <img src="docs/img/hero.jpg" width="80%" alt="ESP32 LoRa Zero">
 </p>
 
-## Gallery
-
-| Top | Bottom |
-|---|---|
-| <img src="docs/img/board_top.jpg" alt="Assembled board, top"> | <img src="docs/img/board_bottom.jpg" alt="Assembled board, bottom"> |
-| **With shields fitted** | **Size comparison with Raspberry Pi Zero** |
-| <img src="docs/img/board_shields.jpg" alt="Board with RF shields"> | <img src="docs/img/board_vs_pizero.jpg" alt="Next to a Raspberry Pi Zero"> |
-
-### PCB layers
+## PCB layers
 
 <p align="center">
   <img src="docs/img/pcb_layers.png" width="95%" alt="Copper layers: F.Cu, In1.Cu (GND), In2.Cu (3V3), B.Cu">
