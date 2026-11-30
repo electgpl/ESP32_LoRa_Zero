@@ -223,7 +223,7 @@ Use the frequency and output power allowed in your region (e.g. US915, EU868).
 | SX1262 conducted TX power at 915 MHz | ✅ 21.17 dBm channel power (+22 dBm configured) |
 | Antenna port S11 tuning (J2 / J3) with VNA | ⏳ Pending |
 | Thermal simulation (1.23 W, 25 °C ambient) | ✅ Max 65 °C (U3), limiting part U4, ≈ 57 °C max ambient |
-| Meshtastic / custom firmware | ⏳ Pending |
+| Meshtastic / custom firmware | ✅[`MeshModem`](https://github.com/electgpl/MeshModem) |
 
 ### LoRa conducted output power
 
