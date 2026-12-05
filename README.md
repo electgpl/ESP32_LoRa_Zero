@@ -249,8 +249,6 @@ That is about 0.8 dB below the +22 dBm PA setting. The figure includes the IPD a
 
 - J6 pins 1 and 17 tie the board's 3V3 to the header. Add a jumper or 0 Ω (DNP) before any use as a Pi HAT.
 - The power mux status output is unused. Routing it to a GPIO would let firmware know the active power source.
-- The TPS631000 output capacitance is 2 × 22 µF in 0603. Check the effective capacitance under DC bias against TI's 10.4 µF minimum; TI recommends 47 µF.
-- R11 and R12 share the same LCSC / NextPCB part numbers in the BOM, a copy-paste error. The MPN is correct.
 
 ## Video
 
